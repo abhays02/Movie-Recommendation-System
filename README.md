@@ -3,113 +3,40 @@
 <p align="center"><img src="docs/flight-log/flight-log-workflow.gif" width="720" alt="Documented workflow: Load movie data → Compare content → Recommend films" /></p>
 <!-- flight-log-visuals:end -->
 
-MOVIE RECOMMENDATION SYSTEM USING ML
+# Movie Recommendation System
 
-Markdown
-# 🎥 Movie Recommendation System
+A Python notebook that recommends related movies using their content. It works with the TMDB movie and credits datasets.
 
-Recommender systems are powerful techniques widely used to suggest items or products to users based on their preferences, aiming to enhance the user experience by offering personalized recommendations.
+## How it works
 
----
+- Load the two CSV datasets and prepare movie metadata for analysis.
+- Convert movie descriptions into numerical text features using TF-IDF.
+- Compare movies with a sigmoid similarity kernel to return related titles.
+- Inspect the results in the Jupyter notebook.
 
-## 🚀 Features
+## Files
 
-- **Personalized Recommendations**: Suggests movies based on user preferences.
-- **Content-based Filtering**: Recommends movies similar to the ones a user likes.
-- **Collaborative Filtering**: Uses preferences of other users with similar tastes.
-- **Data Visualization**: Provides insights into the dataset using plots and graphs.
+| File | Purpose |
+| --- | --- |
+| [recommender.ipynb](recommender.ipynb) | Data preparation and recommendation experiment |
+| [tmdb_5000_movies.csv](tmdb_5000_movies.csv) | Movie metadata |
+| [tmdb_5000_credits.csv](tmdb_5000_credits.csv) | Movie credits |
 
----
+![Project overview](image.jpg)
 
-## 🖼️ Visual Overview
+## Run locally
 
-### Sample Data Insights
-![Sample Graph](</image.jpg>)  
-*Example: Distribution of movie ratings.*
+```bash
+git clone https://github.com/abhays02/Movie-Recommendation-System.git
+cd Movie-Recommendation-System
+python -m pip install jupyter numpy pandas scikit-learn matplotlib seaborn
+jupyter notebook recommender.ipynb
+```
 
-### Recommendation Flow
-![Recommendation Flow](<image-path>)  
-*How recommendations are generated.*
+Run the notebook cells in order. This repository is a recommendation experiment rather than a deployed service. The source data and code are available for review.
 
----
+## Contributing
 
-## 🛠️ Tech Stack
+Open an issue or submit a pull request. The previous README listed the MIT license; the current repository root does not contain a standalone license file.
 
-The project is built using:
-
-- **Jupyter Notebook**: Interactive environment for code and results.
-- **Python Libraries**:
-  - **NumPy**: For numerical computations.
-  - **Pandas**: For data manipulation.
-  - **Scikit-learn**: For machine learning algorithms.
-  - **Matplotlib & Seaborn**: For data visualization.
-
----
-
-## 📂 Project Structure
-
-/data # Dataset files /notebooks # Jupyter notebooks for analysis and modeling /images # Images used for README or visualizations /models # Saved models and serialized files README.md # Project documentation
-
-Code
-
----
-
-## 📊 Dataset
-
-The dataset contains information about movies, users, and their ratings. It includes:
-
-- **Movies**: Titles, genres, release years.
-- **Users**: Anonymized user IDs.
-- **Ratings**: Numeric scores provided by users for specific movies.
-
----
-
-## 🔧 How to Run
-
-Follow these steps to set up and run the project:
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/abhays02/Movie-Recommendation-System.git
-   cd Movie-Recommendation-System
-Install dependencies: Ensure you have Python and Jupyter Notebook installed. Then, install the required libraries:
-
-bash
-pip install -r requirements.txt
-Run Jupyter Notebook: Launch Jupyter Notebook to explore and run the code:
-
-bash
-jupyter notebook
-Open the relevant notebook (e.g., Recommendation_System.ipynb) and execute the cells.
-
-📈 Methodology
-Data Preprocessing:
-
-Handle missing values, duplicates, and inconsistencies.
-Extract useful features from the dataset.
-Exploratory Data Analysis:
-
-Visualize user ratings, genre popularity, and more.
-Recommendation Techniques:
-
-Content-based Filtering: Uses movie metadata like genres and descriptions.
-Collaborative Filtering: Implements user-based and item-based filtering.
-Evaluation:
-
-Measure recommendation performance using metrics like RMSE.
-
-🤝 Contributing
-We welcome contributions! Here's how you can contribute:
-
-Fork the repository.
-Create a feature branch (git checkout -b feature-name).
-Commit your changes (git commit -m 'Add new feature').
-Push to the branch (git push origin feature-name).
-Open a Pull Request.
-📄 License
-This project is licensed under the MIT License.
-
-💬 Contact
-For any inquiries or feedback, feel free to reach out:
-
-GitHub: @abhays02
+GitHub: [abhays02](https://github.com/abhays02)
