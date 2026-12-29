@@ -1,3 +1,8 @@
+<!-- flight-log-visuals:start -->
+<p align="center"><img src="docs/flight-log/flight-log-motion.gif" width="720" alt="Movie Recommendation Notebook — Flight-Log project identity" /></p>
+<p align="center"><img src="docs/flight-log/flight-log-workflow.gif" width="720" alt="Documented workflow: Load movie data → Compare content → Recommend films" /></p>
+<!-- flight-log-visuals:end -->
+
 MOVIE RECOMMENDATION SYSTEM USING ML
 
 Markdown
